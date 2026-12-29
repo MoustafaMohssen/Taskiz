@@ -3,9 +3,9 @@
 An Arabic daily task tracker for Android. Offline, no account, one screen for today.
 
 <p>
-  <img src="docs/screenshots/today-light.png" width="230" alt="Today, light">
-  <img src="docs/screenshots/today-dark.png" width="230" alt="Today, dark">
-  <img src="docs/screenshots/history-month.png" width="230" alt="History, month view">
+  <img src="docs/screenshots/Today, light.jpg">
+  <img src="docs/screenshots/Today, dark.jpg">
+  <img src="docs/screenshots/History, month view.jpg">
 </p>
 
 ## Why I built it
