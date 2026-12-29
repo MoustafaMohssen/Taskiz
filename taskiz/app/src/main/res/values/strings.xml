@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Taskiz</string>
+
+    <string name="nav_today">النهاردة</string>
+    <string name="nav_history">السجل</string>
+
+    <string name="greeting_morning">صباح الخير</string>
+    <string name="greeting_afternoon">نهارك سعيد</string>
+    <string name="greeting_evening">مساء الخير</string>
+    <string name="greeting_night">ليلة هادية</string>
+    <string name="today_subtitle">النهاردة يوم جديد، خدها خطوة خطوة</string>
+
+    <string name="today_progress">%1$d من %2$d</string>
+    <string name="today_percent">%1$d%%</string>
+    <string name="today_habits_done">%1$d من %2$d عادات</string>
+    <string name="today_celebrate">تمام! اليوم كمل</string>
+    <string name="today_summary_counts">خلصت %1$d من %2$d</string>
+    <string name="ring_fraction">%1$d/%2$d</string>
+    <string name="ring_fraction_empty">—</string>
+
+        <string name="streak_none_short">ابدأ سلسلة</string>
+    <!-- Arabic counts: 3 to 10 take the plural, 11 and above the singular. -->
+    <string name="streak_one">%1$d يوم</string>
+    <string name="streak_two">يومين</string>
+    <string name="streak_few">%1$d أيام</string>
+    <string name="streak_many">%1$d يوم</string>
+    <string name="consistency_one">%1$d من آخر يوم</string>
+    <string name="consistency_two">%1$d من آخر يومين</string>
+    <string name="consistency_few">%1$d من آخر %2$d أيام</string>
+    <string name="consistency_many">%1$d من آخر %2$d يوم</string>
+    <string name="skip_today">تخطي اليوم</string>
+    <string name="skip_undo">إلغاء التخطي</string>
+    <string name="skipped_banner">اليوم متخطّى، السلسلة متجمّدة مش مكسورة</string>
+
+    <string name="empty_title">مفيش تاسكات لسه</string>
+    <string name="empty_subtitle">ابدأ بالسبعة اللي كنت متابعهم، أو اعمل تاسك من عندك</string>
+    <string name="empty_start_seven">ابدأ بالسبعة</string>
+    <string name="empty_add_task">أضف تاسك</string>
+    <string name="nothing_due_today">مفيش تاسك متجدول النهاردة. ارتاح أو زوّد واحد.</string>
+
+    <string name="task_add">أضف تاسك</string>
+    <string name="task_toggle_label">علّم %1$s</string>
+    <string name="task_edit_label">تعديل %1$s</string>
+    <string name="task_editor_title_new">تاسك جديد</string>
+    <string name="task_editor_title_edit">تعديل التاسك</string>
+    <string name="task_name_hint">اسم التاسك</string>
+    <string name="task_icons">الأيقونة</string>
+    <string name="task_color">اللون</string>
+    <string name="task_schedule">الجدول</string>
+    <string name="task_note">ملاحظة</string>
+    <string name="task_note_hint">حاجة صغيرة تفتكرها، زي ضغط 80 أو 3 جلسات</string>
+    <string name="task_delete">حذف التاسك</string>
+
+    <string name="schedule_daily">كل يوم</string>
+    <string name="schedule_weekdays">أيام محددة</string>
+    <string name="schedule_times">مرات في الأسبوع</string>
+    <string name="schedule_times_one">مرة في الأسبوع</string>
+    <string name="schedule_times_two">مرتين في الأسبوع</string>
+    <string name="schedule_times_few">%1$d مرات في الأسبوع</string>
+    <string name="schedule_times_many">%1$d مرة في الأسبوع</string>
+    
+
+    <string name="starter_title">ابدأ منين؟</string>
+    <string name="starter_subtitle">دي اقتراحات، عدّل الاسم أو شيل اللي مش عاجبك قبل ما تضيفهم</string>
+    <string name="starter_add_all">أضف الكل</string>
+    <string name="starter_add_selected">أضف %1$d</string>
+    <string name="starter_start_empty">ابدأ فاضي</string>
+
+    <string name="steps_title">خطوات المشي</string>
+    <string name="steps_value">%1$d خطوة</string>
+    <string name="steps_of_target">%1$d من %2$d خطوة</string>
+    <string name="steps_target">الهدف %1$d</string>
+    <string name="steps_reached">وصلت الهدف</string>
+    <string name="steps_target_dialog_title">هدف المشي اليومي</string>
+    <string name="steps_target_hint">عدد الخطوات</string>
+
+    <string name="note_title">ملاحظة اليوم</string>
+    <string name="note_hint">اكتب أي حاجة عن يومك</string>
+
+    <string name="history_title">السجل</string>
+    <string name="history_empty">لسه مفيش أيام متسجلة</string>
+    <string name="history_complete">يوم كامل</string>
+    <string name="history_percent">%1$d%%</string>
+    <string name="history_skipped">يوم متخطّى</string>
+    <string name="history_week_title">آخر ٧ أيام</string>
+    <string name="history_week_average">المتوسط %1$d%%</string>
+    <string name="history_bars_description">رسم بياني لنسبة إنجاز آخر سبعة أيام</string>
+    <string name="history_today">النهاردة</string>
+    
+
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_close">قفل</string>
+</resources>
