@@ -13,11 +13,6 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 
-/**
- * Holds the database and the repository. This is the seam where a dependency
- * injection framework would plug in later; the README explains why it is not
- * here yet.
- */
 class TaskizApp : Application() {
 
     private val database: TaskizDatabase by lazy { TaskizDatabase.get(this) }
