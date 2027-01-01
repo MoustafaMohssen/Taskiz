@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- A reminder is a local notification, asked for when the user sets one. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- The alarm has to run at a chosen minute, with the app closed and the
+         phone in Doze. Without this grant the reminder is still set, but the
+         system may defer it by a few minutes. -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <!-- Held for the few seconds between the alarm and the notification. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- Alarms are cleared by a reboot, an update, a clock change or a timezone
+         change; this lets the app put them back. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:name=".TaskizApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Taskiz">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.Taskiz">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- One reminder coming due. Started by AlarmManager, not by the app. -->
+        <receiver
+            android:name=".reminders.TaskReminderReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.moustafa.taskiz.action.REMIND" />
+            </intent-filter>
+        </receiver>
+
+        <!-- The four things that wipe or skew a pending alarm. -->
+        <receiver
+            android:name=".reminders.BootReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

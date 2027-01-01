@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/build/
+
+# Release signing: your key and its passwords never go into git or into a zip.
+keystore.properties
+*.jks
+*.keystore
+
+# Kotlin build session files
+.kotlin/
